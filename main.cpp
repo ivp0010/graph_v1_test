@@ -55,13 +55,16 @@ void draw_x_power(sf::RenderWindow &window, int power){
 int main(){
 
 	
-	int x;
-	std::cin >> x;
+	std::string x;
+	std::getline(std::cin, x);
+	function_proccesor fp;
+	fp.set_function(x);
+	fp.test();
 	sf::RenderWindow window(sf::VideoMode(800, 800), "graph");
 	window.clear(sf::Color::White);
-	grid g(window);
-	g.drawGrid(window);
-	draw_x_power(window, x);
+//	grid g(window);
+//	g.drawGrid(window);
+//	draw_x_power(window, x);
 	window.display();
 	while (window.isOpen()){
 

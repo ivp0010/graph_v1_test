@@ -3,4 +3,7 @@
 #include <SFML/Graphics.hpp>
 #include <iostream>
 #include <vector>
+#include <stack>
+#include <string>
+#include <cctype>
 #endif

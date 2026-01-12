@@ -129,6 +129,30 @@ graph/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/graph.dir/build.make CMakeFiles/graph.dir/build
 .PHONY : graph/fast
 
+function_proccesor.o: function_proccesor.cpp.o
+.PHONY : function_proccesor.o
+
+# target to build an object file
+function_proccesor.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/graph.dir/build.make CMakeFiles/graph.dir/function_proccesor.cpp.o
+.PHONY : function_proccesor.cpp.o
+
+function_proccesor.i: function_proccesor.cpp.i
+.PHONY : function_proccesor.i
+
+# target to preprocess a source file
+function_proccesor.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/graph.dir/build.make CMakeFiles/graph.dir/function_proccesor.cpp.i
+.PHONY : function_proccesor.cpp.i
+
+function_proccesor.s: function_proccesor.cpp.s
+.PHONY : function_proccesor.s
+
+# target to generate assembly for a file
+function_proccesor.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/graph.dir/build.make CMakeFiles/graph.dir/function_proccesor.cpp.s
+.PHONY : function_proccesor.cpp.s
+
 grid.o: grid.cpp.o
 .PHONY : grid.o
 
@@ -186,6 +210,9 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... graph"
+	@echo "... function_proccesor.o"
+	@echo "... function_proccesor.i"
+	@echo "... function_proccesor.s"
 	@echo "... grid.o"
 	@echo "... grid.i"
 	@echo "... grid.s"

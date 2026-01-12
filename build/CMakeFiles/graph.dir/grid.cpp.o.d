@@ -235,5 +235,9 @@ CMakeFiles/graph.dir/grid.cpp.o: /home/zaiah/projects/graph/grid.cpp \
  /usr/include/SFML/Graphics/Text.hpp \
  /usr/include/SFML/Graphics/VertexBuffer.hpp /usr/include/c++/13/iostream \
  /usr/include/c++/13/istream /usr/include/c++/13/bits/istream.tcc \
+ /usr/include/c++/13/stack /usr/include/c++/13/deque \
+ /usr/include/c++/13/bits/stl_deque.h /usr/include/c++/13/bits/deque.tcc \
+ /usr/include/c++/13/bits/stl_stack.h \
  /home/zaiah/projects/graph/class_headers.h \
- /home/zaiah/projects/graph/grid.h
+ /home/zaiah/projects/graph/grid.h \
+ /home/zaiah/projects/graph/function_proccesor.h

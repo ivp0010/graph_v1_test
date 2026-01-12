@@ -1,4 +1,6 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/graph.dir/function_proccesor.cpp.o"
+  "CMakeFiles/graph.dir/function_proccesor.cpp.o.d"
   "CMakeFiles/graph.dir/grid.cpp.o"
   "CMakeFiles/graph.dir/grid.cpp.o.d"
   "CMakeFiles/graph.dir/main.cpp.o"
